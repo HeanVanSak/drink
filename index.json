@@ -1,0 +1,72 @@
+[
+    {
+        "Id": 1,
+        "Name": "Coca Cola",
+        "description": "Classic carbonated cola drink",
+        "price": 1.5,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfm4emptOeV7JJ4gTCaV5dpwLZa3sgDUnwtA&s"
+    },
+    {
+        "Id": 2,
+        "Name": "Orange Juice",
+        "description": "Fresh squeezed orange juice",
+        "price": 2.0,
+        "image": "https://rita.com.vn/images/2024/Products/Fruit-juice/Orange-pulp/1L_pet_bottle_Orange_juice_with_Pulp_Drink_Natural.webp"
+    },
+    {
+        "Id": 3,
+        "Name": "Lemonade",
+        "description": "Refreshing lemon flavored drink",
+        "price": 1.2,
+        "image": "https://i5.walmartimages.com/asr/1e792402-76b7-4042-b86d-8c2df1bfabd7.394d654cddde3e416f32399230b58182.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF"
+    },
+    {
+        "Id": 4,
+        "Name": "Iced Coffee",
+        "description": "Cold brewed coffee with ice",
+        "price": 2.5,
+        "image": "https://cdn.loveandlemons.com/wp-content/uploads/2025/05/how-to-make-iced-coffee-at-home.jpg"
+    },
+    {
+        "Id": 5,
+        "Name": "Strawberry Smoothie",
+        "description": "Blended strawberry and milk drink",
+        "price": 3.0,
+        "image": "https://foodsharingvegan.com/wp-content/uploads/2022/03/Strawberry-Yogurt-Smoothie-Plant-Based-on-a-Budget-1-2.jpg"
+    },
+    {
+        "Id": 6,
+        "Name": "Green Tea",
+        "description": "Healthy hot green tea beverage",
+        "price": 1.0,
+        "image": "https://marveltea.com/cdn/shop/files/Lemon_Green_Tea_Bagt_940x-min_1e8ad299-685c-4133-ab92-44f68033296d_grande.webp?v=1724847740"
+    },
+    {
+        "Id": 7,
+        "Name": "Mango Juice",
+        "description": "Sweet tropical mango drink",
+        "price": 2.2,
+        "image": "https://myfoodstory.com/wp-content/uploads/2024/05/Mango-Juice-4-500x500.jpg"
+    },
+    {
+        "Id": 8,
+        "Name": "Milkshake",
+        "description": "Creamy vanilla milkshake",
+        "price": 3.5,
+        "image": "https://tastesofhomemade.com/wp-content/uploads/2022/05/Twix-Milkshake-4.jpg"
+    },
+    {
+        "Id": 9,
+        "Name": "Mineral Water",
+        "description": "Pure bottled mineral water",
+        "price": 0.8,
+        "image": "https://png.pngtree.com/png-clipart/20241121/original/pngtree-mineral-water-bottles-png-image_17283269.png"
+    },
+    {
+        "Id": 10,
+        "Name": "Energy Drink",
+        "description": "Boosting caffeinated energy drink",
+        "price": 2.8,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTklCs-m9EBug9dOG7Y0y_7qcpsrQtUxvytNA&s"
+    }
+]
